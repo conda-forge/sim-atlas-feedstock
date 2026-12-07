@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.19"
+  version: "0.20.0"
   python_min: '3.12'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sim-atlas/sim_atlas-${{ version }}.tar.gz
-  sha256: 71d98a72babad0fd5ad064d9cebe055ed408255d3df5251909d1a58717be19a6
+  sha256: 32174cff2aaf494e4b2ffe5da40730c7d077aee06a02e76734083e460fc09238
 
 build:
   number: 0
